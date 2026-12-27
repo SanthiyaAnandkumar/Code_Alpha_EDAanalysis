@@ -1,0 +1,17 @@
+REVIEWPULSE - EDA INSIGHTS REPORT
+=============================================
+
+Total Records: 4915
+Total Columns: 12
+Duplicate Records: 0
+Original Missing Values: 2
+Remaining Missing Values: 0
+Average Product Rating: 4.59
+Most Common Rating: 5.0
+High Rating Percentage: 90.52%
+Average Review Length: 267.69 characters
+Longest Review: 8638 characters
+Unusual Review Lengths: 464
+Invalid Ratings: 0
+
+Analysis completed successfully.
